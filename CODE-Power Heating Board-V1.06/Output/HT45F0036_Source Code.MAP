@@ -1,0 +1,853 @@
+
+Linker Version 8.7.7.220718
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\MAIN.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\CMP_OPA_CALIBRATE.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PPG_IGBT_CONTROL.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\TIMER.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\UART_DEBUG.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\STARTUP1_L.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\UI.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\BEEP_FAN.OBJ
+Input Object File: d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\POWERLIMIT.OBJ
+Input Object File: C:\Users\FANWEI~1\AppData\Local\Temp\LOWPOWER_CONTROLV100.OBJ
+Input Object File: C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ
+
+Input Library File: C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB
+Input Library File: C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\v3_lmrsc.lib
+
+
+     Bank    Start     End      Length     Class    AvgIns    Name
+     00h     0000h     0000h    0001h      CODE               @code (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\MAIN.OBJ)
+     00h     0004h     0007h    0004h      CODE               @ISR_CMP4_code (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     0008h     000bh    0004h      CODE               @ISR_CMP1_code (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     000ch     0011h    0006h      CODE               @crom (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\POWERLIMIT.OBJ)
+     00h     0014h     0017h    0004h      CODE               @ISR_ADC_code (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     0018h     001bh    0004h      CODE               @ISR_CMP2_code (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     001ch     001fh    0004h      CODE               @ISR_CMP3_code (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     0024h     0027h    0004h      CODE               @ISR_TMR0_TMR1_code (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     0028h     002bh    0004h      CODE               @ISR_CMP5_code (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     002ch     0031h    0006h      CODE               _Timer2_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\TIMER.OBJ)
+     00h     0034h     0037h    0004h      CODE               @ISR_PPGATCD_code (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     0038h     003bh    0004h      CODE               @ISR_PPGRETRI_code (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     003ch     003fh    0004h      CODE               @I2c_ISR_code (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     0040h     0060h    0021h      CODE               @start (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\MAIN.OBJ)
+     00h     0061h     0073h    0013h      CODE               @ROMDATA_BASE (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\STARTUP1_L.OBJ)
+     00h     0074h     009bh    0028h      CODE               _main (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\MAIN.OBJ)
+     00h     009ch     00a7h    000ch      CODE               _ISR_CMP_OPA_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\CMP_OPA_CALIBRATE.OBJ)
+     00h     00a8h     00fah    0053h      CODE               _Calibration_OPA (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\CMP_OPA_CALIBRATE.OBJ)
+     00h     00fbh     0149h    004fh      CODE               _Calibration_CMP0 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\CMP_OPA_CALIBRATE.OBJ)
+     00h     014ah     018fh    0046h      CODE               _Calibration_CMP (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\CMP_OPA_CALIBRATE.OBJ)
+     00h     0190h     01eah    005bh      CODE               _CMP_OPA_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\CMP_OPA_CALIBRATE.OBJ)
+     00h     01ebh     021dh    0033h      CODE               _PPG_Config (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PPG_IGBT_CONTROL.OBJ)
+     00h     021eh     0236h    0019h      CODE               _IGBT_PowerOn (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PPG_IGBT_CONTROL.OBJ)
+     00h     0237h     0245h    000fh      CODE               _PowerOnProc (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PPG_IGBT_CONTROL.OBJ)
+     00h     0246h     024fh    000ah      CODE               _PowerOffProc (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PPG_IGBT_CONTROL.OBJ)
+     00h     0250h     030ah    00bbh      CODE               _Adj_Power (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PPG_IGBT_CONTROL.OBJ)
+     00h     030bh     0314h    000ah      CODE               _Timer0_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\TIMER.OBJ)
+     00h     0315h     031fh    000bh      CODE               _Timer1_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\TIMER.OBJ)
+     00h     0320h     0348h    0029h      CODE               _TimeBase (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\TIMER.OBJ)
+     00h     0349h     038ah    0042h      CODE               _ADC_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     00h     038bh     03e6h    005ch      CODE               _Moving_AVG_Filter (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     00h     03e7h     04f0h    010ah      CODE               _ADC_Task (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     00h     04f1h     061ch    012ch      CODE               _ProtectWithAD_Task (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     061dh     063ah    001eh      CODE               _Protect_ErrRecovery (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     063bh     064dh    0013h      CODE               _Surge_Protect (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     064eh     0683h    0036h      CODE               _NTC_Detect (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     0684h     06a9h    0026h      CODE               _OverTEMP_PowerDrop (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     06aah     06bch    0013h      CODE               _IIC_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     06bdh     06d7h    001bh      CODE               _IIC_TimeOut (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     06d8h     078eh    00b7h      CODE               _I2c_ISR (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     078fh     0796h    0008h      CODE               _Prepare_PanDetect (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     0797h     080bh    0075h      CODE               _PanMoveOut_Detect (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     080ch     0857h    004ch      CODE               _Pan_Detect_Cnt (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     0858h     08adh    0056h      CODE               _PanMoveIn_Detect (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     08aeh     08e8h    003bh      CODE               _ISR_CMP4 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     08e9h     0927h    003fh      CODE               _ISR_TMR0_TMR1 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     0928h     092eh    0007h      CODE               _ISR_ADC (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     092fh     0946h    0018h      CODE               _ISR_CMP1 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     0947h     094eh    0008h      CODE               _ISR_CMP2 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     094fh     0953h    0005h      CODE               _ISR_CMP3 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     0954h     095dh    000ah      CODE               _ISR_CMP5 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     095eh     0963h    0006h      CODE               _ISR_PPGATCD (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     0964h     0989h    0026h      CODE               _ISR_PPGRETRI (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     098ah     09b4h    002bh      CODE               _ClearMemory (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ)
+     00h     09b5h     09e6h    0032h      CODE               _IO_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ)
+     00h     09e7h     0a0ah    0024h      CODE               _Var_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ)
+     00h     0a0bh     0a1bh    0011h      CODE               _System_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ)
+     00h     0a1ch     0a74h    0059h      CODE               _UI_Task (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\UI.OBJ)
+     00h     0a75h     0aa7h    0033h      CODE               _LowPow_PowerUpdata (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\UI.OBJ)
+     00h     0aa8h     0aafh    0008h      CODE               _Beep_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\BEEP_FAN.OBJ)
+     00h     0ab0h     0afah    004bh      CODE               _Beep_Task (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\BEEP_FAN.OBJ)
+     00h     0afbh     0b05h    000bh      CODE               _Fan_Task (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\BEEP_FAN.OBJ)
+     00h     0b06h     0b85h    0080h      CODE               _Get_LimTargetPower (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\POWERLIMIT.OBJ)
+     00h     0b86h     0be5h    0060h      CODE               _LowPow_Control (C:\Users\FANWEI~1\AppData\Local\Temp\LOWPOWER_CONTROLV100.OBJ)
+     00h     0be6h     0c1ch    0037h      CODE               _LowPow_Init (C:\Users\FANWEI~1\AppData\Local\Temp\LOWPOWER_CONTROLV100.OBJ)
+     00h     0c1dh     0ca8h    008ch      CODE               _PowerControl (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     0ca9h     0cbch    0014h      CODE               _Voltage_Calculation (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     0cbdh     0ceah    002eh      CODE               _Current_Calculation (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     0cebh     0d40h    0056h      CODE               _PowerCalculation_Function (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     0d41h     0d56h    0016h      CODE               _PowerControl_Task (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     0d57h     0d60h    000ah      CODE               __DELAYX (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0d61h     0d6eh    000eh      CODE               _builtin_holtek_delay_isr00 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0d6fh     0d93h    0025h      CODE               _builtin_holtek_divmodhi4_isr00 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0d94h     0da6h    0013h      CODE               _builtin_holtek_mulhi3_isr00 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0da7h     0dc5h    001fh      CODE               _builtin_holtek_mulsi3_isr00 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0dc6h     0dd3h    000eh      CODE               _CROM2PROM (CROM2PROM)
+     00h     0085h     0085h    0001h      DATA     2         @BITDATASEC (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\STARTUP1_L.OBJ)
+     00h     0086h     0086h    0001h      DATA     77        @data_ra (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0087h     0087h    0001h      DATA     73        @data_rb (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0088h     0088h    0001h      DATA     67        @data_rc (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0089h     0089h    0001h      DATA     23        @data_rd (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     008ah     008ah    0001h      DATA     15        @data_re (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     008bh     008bh    0001h      DATA     4         @data_rf (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     008ch     008ch    0001h      DATA     4         @data_rg (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     008dh     008dh    0001h      DATA     12        @data_rb24 (isr:ra~rh)
+     00h     008eh     008eh    0001h      DATA     7         @data_rc24 (isr:ra~rh)
+     00h     008fh     008fh    0001h      DATA     2         @data_r13c (isr:ra~rh)
+     00h     0090h     0090h    0001h      DATA     2         @data_r23c (isr:ra~rh)
+     00h     0091h     0091h    0001h      DATA     6         @data_rb3c (isr:ra~rh)
+     00h     0092h     0092h    0001h      DATA     2         @data_rc3c (isr:ra~rh)
+     00h     0093h     0093h    0001h      DATA     2         @data_ra3c (isr:ra~rh)
+     00h     0094h     0094h    0001h      DATA     2         @data_r104 (isr:ra~rh)
+     00h     0095h     0095h    0001h      DATA     2         @data_r204 (isr:ra~rh)
+     00h     0096h     0096h    0001h      DATA     2         @data_r124 (isr:ra~rh)
+     00h     0097h     0097h    0001h      DATA     2         @data_r224 (isr:ra~rh)
+     00h     0098h     0098h    0001h      DATA     2         @data_r114 (isr:ra~rh)
+     00h     0099h     0099h    0001h      DATA     2         @data_r214 (isr:ra~rh)
+     00h     009ah     009ah    0001h      DATA     2         @data_r108 (isr:ra~rh)
+     00h     009bh     009bh    0001h      DATA     2         @data_r208 (isr:ra~rh)
+     00h     009ch     009ch    0001h      DATA     2         @data_r118 (isr:ra~rh)
+     00h     009dh     009dh    0001h      DATA     2         @data_r218 (isr:ra~rh)
+     00h     009eh     009eh    0001h      DATA     2         @data_r11c (isr:ra~rh)
+     00h     009fh     009fh    0001h      DATA     2         @data_r21c (isr:ra~rh)
+     00h     00a0h     00a0h    0001h      DATA     2         @data_r128 (isr:ra~rh)
+     00h     00a1h     00a1h    0001h      DATA     2         @data_r228 (isr:ra~rh)
+     00h     00a2h     00a2h    0001h      DATA     2         @data_r134 (isr:ra~rh)
+     00h     00a3h     00a3h    0001h      DATA     2         @data_r234 (isr:ra~rh)
+     00h     00a4h     00a4h    0001h      DATA     2         @data_r138 (isr:ra~rh)
+     00h     00a5h     00a5h    0001h      DATA     2         @data_r238 (isr:ra~rh)
+     00h     00a6h     00a6h    0001h      DATA     2         @data_rb38 (isr:ra~rh)
+     00h     00a7h     00a7h    0001h      DATA     1         @data_rc38 (isr:ra~rh)
+     00h     00a8h     00a8h    0001h      DATA     3         @data_ra24 (isr:ra~rh)
+     00h     00a9h     00a9h    0001h      DATA     4         @data_rb04 (isr:ra~rh)
+     00h     00aah     00aah    0001h      DATA     2         @data_rc04 (isr:ra~rh)
+     00h     00c5h     00c6h    0002h      DATA     15        @HCCINIT_u16ErrorBuf (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     00c7h     00c7h    0001h      DATA     12        @HCCINIT_Statu_LowPow_Work (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     00c8h     00c8h    0001h      DATA     9         @HCCINIT_OffCurrent_TH (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     00c9h     00cah    0002h      DATA     8         @HCCINIT___v_buf_ch2_2935 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     00h     00cbh     00cbh    0001h      DATA     5         @HCCINIT___OverIGBTtemper_Cnt_2921 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     00cch     00cch    0001h      DATA     4         @HCCINIT___u8_Ntc_IgbtError_Cnt_2928 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     00cdh     00cdh    0001h      DATA     4         @HCCINIT_iic_Tx_Step (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     00ceh     00ceh    0001h      DATA     4         @HCCINIT_iic_Rx_Step (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     00cfh     00cfh    0001h      DATA     4         @HCCINIT___OffCurrent_Cnt_2920 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     00d0h     00d0h    0001h      DATA     4         @HCCINIT___Timer10mS_2918 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00d1h     00d1h    0001h      DATA     3         @HCCINIT___u8_Ntc_PadError_Cnt_2929 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     00d2h     00d2h    0001h      DATA     3         @HCCINIT_PanDetPulseNum (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     00d3h     00d3h    0001h      DATA     3         @HCCINIT___Timer1mS_2917 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00d4h     00d4h    0001h      DATA     3         @HCCINIT_OvpLock_Cnt (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00d5h     00d5h    0001h      DATA     3         @HCCINIT___Beep_Off_Cnt_2916 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\BEEP_FAN.OBJ)
+     00h     00d6h     00dah    0005h      DATA     0         @HCCINIT_AD_Vac_Buf (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     00h     00dbh     00e3h    0009h      DATA     0         @HCCINIT_AD_Iac_Buf (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     00h     00e4h     00e5h    0002h      DATA     33        @HCCINIT0_PPGTA_copy (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PPG_IGBT_CONTROL.OBJ)
+     00h     00e6h     00e6h    0001h      DATA     31        @HCCINIT0_IH_Status_App (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     00e7h     00e7h    0001h      DATA     12        @HCCINIT0_Temp_IGBT (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     00h     00e8h     00e9h    0002h      DATA     11        @HCCINIT0_PPGTA_Min (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PPG_IGBT_CONTROL.OBJ)
+     00h     00eah     00ebh    0002h      DATA     11        @HCCINIT0_LimTargetPower (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     00ech     00edh    0002h      DATA     10        @HCCINIT0_Temp_PAN (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     00h     00eeh     00eeh    0001h      DATA     10        @HCCINIT0_PowerStep (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     00efh     00f0h    0002h      DATA     10        @HCCINIT0_PPGTA_buf (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     00f1h     00f1h    0001h      DATA     9         @HCCINIT0_Check_Sum (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     00f2h     00f2h    0001h      DATA     9         @HCCINIT0_PowerStep_buf (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     00f3h     00f3h    0001h      DATA     9         @HCCINIT0_StartWorkCount (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     00f4h     00f5h    0002h      DATA     9         @HCCINIT0_R_PowerIV (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     00f6h     00f7h    0002h      DATA     8         @HCCINIT0___v_buf_ch1_2934 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     00h     00f8h     00f9h    0002h      DATA     8         @HCCINIT0_ADCUR (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     00h     00fah     00fah    0001h      DATA     8         @HCCINIT0_PanMoveInDet (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     00fbh     00fbh    0001h      DATA     8         @HCCINIT0_LowPow_Cnt (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     00fch     00fch    0001h      DATA     7         @HCCINIT0_HW_State_type1 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     00fdh     00fdh    0001h      DATA     7         @HCCINIT0_ErrRecoveryTimer (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     00feh     00feh    0001h      DATA     7         @HCCINIT0_ControlSet_App (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     00ffh     00ffh    0001h      DATA     7         @HCCINIT0_Beep_Cmd (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\BEEP_FAN.OBJ)
+     01h     0080h     0081h    0002h      DATA     6         @HCCINIT0_ADVOL (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     01h     0082h     0082h    0001h      DATA     6         @HCCINIT0_AD_Vac (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     01h     0083h     0083h    0001h      DATA     6         @HCCINIT0_IGBT_OvertemperCnt (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     01h     0084h     0084h    0001h      DATA     6         @HCCINIT0_LowPow_ON (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     01h     0085h     0085h    0001h      DATA     5         @HCCINIT0_AD_Iac (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     01h     0086h     0086h    0001h      DATA     5         @HCCINIT0_OverPADtemper_Cnt (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     01h     0087h     0087h    0001h      DATA     5         @HCCINIT0_cmd (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     0088h     0088h    0001h      DATA     5         @HCCINIT0_NoPanDetectedCnt (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     01h     0089h     0089h    0001h      DATA     5         @HCCINIT0_PanDetPulseCnt (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     01h     008ah     008bh    0002h      DATA     5         @HCCINIT0_Beep_Cnt (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\BEEP_FAN.OBJ)
+     01h     008ch     008dh    0002h      DATA     5         @HCCINIT0_TargetPower (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     01h     008eh     008eh    0001h      DATA     5         @HCCINIT0_PowerChgDebCntP (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     01h     008fh     008fh    0001h      DATA     4         @HCCINIT0_Ad_value (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     01h     0090h     0090h    0001h      DATA     4         @HCCINIT0_Ad_ChannelIndex (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     01h     0091h     0091h    0001h      DATA     4         @HCCINIT0_OverCurrentCnt (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     01h     0092h     0092h    0001h      DATA     4         @HCCINIT0_UnderVoltageCnt (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     01h     0093h     0093h    0001h      DATA     4         @HCCINIT0_OverVoltageCnt (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     01h     0094h     0095h    0002h      DATA     4         @HCCINIT0_LowPow_EndTime_Cnt (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     01h     0096h     0096h    0001h      DATA     4         @HCCINIT0_PowerChgDebCntN (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     01h     0097h     0097h    0001h      DATA     3         @HCCINIT0___Timer_1S_2924 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\TIMER.OBJ)
+     01h     0098h     0098h    0001h      DATA     3         @HCCINIT0___Timer_100mS_2923 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\TIMER.OBJ)
+     01h     0099h     0099h    0001h      DATA     3         @HCCINIT0___Timer_20mS_2922 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\TIMER.OBJ)
+     01h     009ah     009ah    0001h      DATA     3         @HCCINIT0___Timer_10mS_2921 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\TIMER.OBJ)
+     01h     009bh     009bh    0001h      DATA     3         @HCCINIT0_Ntc_HotTIME (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     01h     009ch     00a0h    0005h      DATA     3         @HCCINIT0___IIC_read_data_2946 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00a1h     00a1h    0001h      DATA     3         @HCCINIT0_I2cError_Cnt (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00a2h     00a3h    0002h      DATA     3         @HCCINIT0_Tcr_buf (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ)
+     01h     00a4h     00a7h    0004h      DATA     3         @HCCINIT0_R_Iac_2048 (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     01h     00a8h     00a9h    0002h      DATA     2.5       @HCCINIT0_BI (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ)
+     01h     00aah     00aah    0001h      DATA     2         @HCCINIT0_ADPAN (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     01h     00abh     00abh    0001h      DATA     2         @HCCINIT0_ADIGBT (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     01h     00ach     00adh    0002h      DATA     2         @HCCINIT0_KI (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ)
+     01h     00aeh     00aeh    0001h      DATA     2         @HCCINIT0_LowPow_EndTime (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ)
+     01h     00afh     00afh    0001h      DATA     2         @HCCINIT0_KV (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ)
+     01h     00b0h     00b0h    0001h      DATA     2         @HCCINIT0_LowPow_Cycle (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     01h     00b1h     00b2h    0002h      DATA     2         @HCCINIT0_R_Vac_64 (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     01h     00b3h     00b3h    0001h      DATA     1         @HCCINIT0_Undefine (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00b4h     00b4h    0001h      DATA     1         @HCCINIT0_pulseWidth_buf (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00b5h     00b5h    0001h      DATA     1         @HCCINIT0_pulseNum_buf (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00b6h     00b6h    0001h      DATA     1         @HCCINIT0_TargetTemp_buf (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00b7h     00b7h    0001h      DATA     0         @HCCINIT0_Adrh_Buf (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     01h     00b8h     00b8h    0001h      DATA     0         @HCCINIT0_Adrl_Buf (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     01h     00b9h     00b9h    0001h      DATA     0         @HCCINIT0_Temp_Coil (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     01h     00bah     00bah    0001h      DATA     0         @HCCINIT0_Cur_Cal_L (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00bbh     00bbh    0001h      DATA     0         @HCCINIT0_Cur_Cal_H (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00bch     00bch    0001h      DATA     0         @HCCINIT0_Vol_Cal_L (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00bdh     00bdh    0001h      DATA     0         @HCCINIT0_Vol_Cal_H (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00beh     00beh    0001h      DATA     0         @HCCINIT0_panOut_Current_buf (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00bfh     00bfh    0001h      DATA     0         @HCCINIT0_Igbt_ovp_buf (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00c0h     00c0h    0001h      DATA     0         @HCCINIT0_data (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00c1h     00c1h    0001h      DATA     0         @HCCINIT0_dataID (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00c2h     00c2h    0001h      DATA     0         @HCCINIT0_OtherSet_App (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00c3h     00c3h    0001h      DATA     0         @HCCINIT0_ProtectSet_App (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00c4h     00c4h    0001h      DATA     0         @HCCINIT0_PanDetSet_App (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     01h     00c5h     00c6h    0002h      DATA     0         @HCCINIT0_TargetTemp (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\UI.OBJ)
+     01h     00c7h     00c7h    0001h      DATA     0         @HCCINIT0_R_PanTemp (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\UI.OBJ)
+     01h     00c8h     00c8h    0001h      DATA     2         @data_r304 (isr:ra~rh)
+     01h     00c9h     00c9h    0001h      DATA     2         @data_r404 (isr:ra~rh)
+     01h     00cah     00cah    0001h      DATA     2         @data_r504 (isr:ra~rh)
+     01h     00cbh     00cbh    0001h      DATA     2         @data_r604 (isr:ra~rh)
+     01h     00cch     00cch    0001h      DATA     2         @data_r324 (isr:ra~rh)
+     01h     00cdh     00cdh    0001h      DATA     2         @data_r424 (isr:ra~rh)
+     01h     00ceh     00ceh    0001h      DATA     2         @data_r524 (isr:ra~rh)
+     01h     00cfh     00cfh    0001h      DATA     2         @data_r624 (isr:ra~rh)
+
+     Local Sections
+
+     Bank    Start     End      Length     Class    AvgIns    Name
+     00h     00c5h     00c5h    0000h      LOCAL    0         @dummy (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\MAIN.OBJ)
+     00h     00c5h     00c5h    0000h      LOCAL    0         _main (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\MAIN.OBJ)
+     00h     00b4h     00b4h    0001h      LOCAL    6         _builtin_holtek_delay_isr00 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _ClearMemory (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ)
+     00h     00b9h     00b9h    0000h      LOCAL    0         _System_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _IO_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _Timer0_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\TIMER.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _Timer1_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\TIMER.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _Timer2_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\TIMER.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _ADC_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     00h     00b9h     00b9h    0000h      LOCAL    0         _CMP_OPA_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\CMP_OPA_CALIBRATE.OBJ)
+     00h     00b4h     00b6h    0003h      LOCAL    5.3333    _Calibration_CMP0 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\CMP_OPA_CALIBRATE.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         __DELAYX (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00b5h     00b7h    0003h      LOCAL    6         _Calibration_OPA (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\CMP_OPA_CALIBRATE.OBJ)
+     00h     00b4h     00b8h    0005h      LOCAL    4.6       _Calibration_CMP (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\CMP_OPA_CALIBRATE.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _ISR_CMP_OPA_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\CMP_OPA_CALIBRATE.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _Beep_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\BEEP_FAN.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _IIC_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _PPG_Config (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PPG_IGBT_CONTROL.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _Var_Init (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INIT.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _Surge_Protect (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _LowPow_PowerUpdata (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\UI.OBJ)
+     00h     00c4h     00c4h    0001h      LOCAL    7         _ADC_Task (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     00h     00bch     00c3h    0008h      LOCAL    4.125     _Moving_AVG_Filter (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\ADC.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _Crom2Prom (CROM2PROM)
+     00h     00b4h     00bbh    0008h      LOCAL    4.25      _builtin_holtek_divmodhi4_isr00 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _OverTEMP_PowerDrop (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _NTC_Detect (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _Protect_ErrRecovery (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     00b5h     00b5h    0000h      LOCAL    0         _PanMoveIn_Detect (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _Prepare_PanDetect (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     00b4h     00b4h    0001h      LOCAL    5         _Pan_Detect_Cnt (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _PowerOffProc (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PPG_IGBT_CONTROL.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _IGBT_PowerOn (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PPG_IGBT_CONTROL.OBJ)
+     00h     00c4h     00c4h    0000h      LOCAL    0         _PowerControl_Task (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     00c0h     00c3h    0004h      LOCAL    2         _PowerCalculation_Function (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     00bah     00beh    0005h      LOCAL    3.6       _Current_Calculation (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     00b4h     00b9h    0006h      LOCAL    5.1667    _builtin_holtek_mulhi3_isr00 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00bah     00bch    0003h      LOCAL    2.6667    _Voltage_Calculation (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     00b4h     00bfh    000ch      LOCAL    3.0833    _builtin_holtek_mulsi3_isr00 (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00beh     00beh    0000h      LOCAL    0         _PowerControl (C:\Users\FANWEI~1\AppData\Local\Temp\POWCALCULATEV100.OBJ)
+     00h     00bah     00bdh    0004h      LOCAL    6         _Get_LimTargetPower (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\POWERLIMIT.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _IIC_TimeOut (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     00b5h     00b5h    0000h      LOCAL    0         _UI_Task (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\UI.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _PowerOnProc (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PPG_IGBT_CONTROL.OBJ)
+     00h     00b4h     00b4h    0001h      LOCAL    3         _Beep_Task (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\BEEP_FAN.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _Fan_Task (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\BEEP_FAN.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _PanMoveOut_Detect (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PAN_DETECT.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _TimeBase (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\TIMER.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         _ProtectWithAD_Task (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PROTECTION.OBJ)
+     00h     00b4h     00b4h    0000h      LOCAL    0         @dummy60 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     00b3h     00b3h    0001h      LOCAL    11        _I2c_ISR (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\I2C.OBJ)
+     00h     00b3h     00b3h    0000h      LOCAL    0         @dummy4 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00b3h     00b3h    0000h      LOCAL    0         _ISR_CMP4 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00afh     00b2h    0004h      LOCAL    2.5       _LowPow_Init (C:\Users\FANWEI~1\AppData\Local\Temp\LOWPOWER_CONTROLV100.OBJ)
+     00h     00afh     00afh    0000h      LOCAL    0         @dummy36 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00afh     00afh    0000h      LOCAL    0         _ISR_TMR0_TMR1 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         _LowPow_Control (C:\Users\FANWEI~1\AppData\Local\Temp\LOWPOWER_CONTROLV100.OBJ)
+     00h     00abh     00aeh    0004h      LOCAL    7         _Adj_Power (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\PPG_IGBT_CONTROL.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         @dummy20 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         _ISR_ADC (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         @dummy8 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         _ISR_CMP1 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         @dummy24 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         _ISR_CMP2 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         @dummy28 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         _ISR_CMP3 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         @dummy40 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         _ISR_CMP5 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         @dummy52 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         _ISR_PPGATCD (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         @dummy56 (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+     00h     00abh     00abh    0000h      LOCAL    0         _ISR_PPGRETRI (d:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\INTERRUPT.OBJ)
+
+     Public Symbols Information
+     Address            Public by Name
+     00f8h              _ADCUR
+     0349h              _ADC_Init
+     03e7h              _ADC_Task
+     01abh              _ADIGBT
+     01aah              _ADPAN
+     0180h              _ADVOL
+     0185h              _AD_Iac
+     00dbh              _AD_Iac_Buf
+     0182h              _AD_Vac
+     00d6h              _AD_Vac_Buf
+     0190h              _Ad_ChannelIndex
+     018fh              _Ad_value
+     0250h              _Adj_Power
+     01b7h              _Adrh_Buf
+     01b8h              _Adrl_Buf
+     01a8h              _BI
+     00ffh              _Beep_Cmd
+     018ah              _Beep_Cnt
+     0aa8h              _Beep_Init
+     0ab0h              _Beep_Task
+     0190h              _CMP_OPA_Init
+     014ah              _Calibration_CMP
+     00fbh              _Calibration_CMP0
+     00b8h              _Calibration_CMP_2
+     00a8h              _Calibration_OPA
+     00f1h              _Check_Sum
+     098ah              _ClearMemory
+     00feh              _ControlSet_App
+     0dc6h              _Crom2Prom
+     0dc6h              _Crom2PromNext
+     01bbh              _Cur_Cal_H
+     01bah              _Cur_Cal_L
+     0cbdh              _Current_Calculation
+     00fdh              _ErrRecoveryTimer
+     0afbh              _Fan_Task
+     0b06h              _Get_LimTargetPower
+     00fch              _HW_State_type1
+     01a1h              _I2cError_Cnt
+     06d8h              _I2c_ISR
+     0183h              _IGBT_OvertemperCnt
+     021eh              _IGBT_PowerOn
+     00e6h              _IH_Status_App
+     06aah              _IIC_Init
+     06bdh              _IIC_TimeOut
+     09b5h              _IO_Init
+     0928h              _ISR_ADC
+     092fh              _ISR_CMP1
+     0947h              _ISR_CMP2
+     094fh              _ISR_CMP3
+     08aeh              _ISR_CMP4
+     0954h              _ISR_CMP5
+     009ch              _ISR_CMP_OPA_Init
+     095eh              _ISR_PPGATCD
+     0964h              _ISR_PPGRETRI
+     08e9h              _ISR_TMR0_TMR1
+     01bfh              _Igbt_ovp_buf
+     01ach              _KI
+     01afh              _KV
+     00eah              _LimTargetPower
+     00fbh              _LowPow_Cnt
+     0b86h              _LowPow_Control
+     01b0h              _LowPow_Cycle
+     01aeh              _LowPow_EndTime
+     0194h              _LowPow_EndTime_Cnt
+     0be6h              _LowPow_Init
+     0184h              _LowPow_ON
+     0a75h              _LowPow_PowerUpdata
+     038bh              _Moving_AVG_Filter
+     00bch              _Moving_AVG_Filter_2
+     064eh              _NTC_Detect
+     0188h              _NoPanDetectedCnt
+     019bh              _Ntc_HotTIME
+     00c8h              _OffCurrent_TH
+     01c2h              _OtherSet_App
+     0191h              _OverCurrentCnt
+     0186h              _OverPADtemper_Cnt
+     0684h              _OverTEMP_PowerDrop
+     0193h              _OverVoltageCnt
+     00d4h              _OvpLock_Cnt
+     00e8h              _PPGTA_Min
+     00efh              _PPGTA_buf
+     00e4h              _PPGTA_copy
+     01ebh              _PPG_Config
+     0189h              _PanDetPulseCnt
+     00d2h              _PanDetPulseNum
+     01c4h              _PanDetSet_App
+     00fah              _PanMoveInDet
+     0858h              _PanMoveIn_Detect
+     0797h              _PanMoveOut_Detect
+     080ch              _Pan_Detect_Cnt
+     0cebh              _PowerCalculation_Function
+     0196h              _PowerChgDebCntN
+     018eh              _PowerChgDebCntP
+     0c1dh              _PowerControl
+     0d41h              _PowerControl_Task
+     0246h              _PowerOffProc
+     0237h              _PowerOnProc
+     00eeh              _PowerStep
+     00f2h              _PowerStep_buf
+     0010h              _PowerVad_Tab
+     078fh              _Prepare_PanDetect
+     01c3h              _ProtectSet_App
+     04f1h              _ProtectWithAD_Task
+     061dh              _Protect_ErrRecovery
+     01a4h              _R_Iac_2048
+     01c7h              _R_PanTemp
+     00f4h              _R_PowerIV
+     01b1h              _R_Vac_64
+     00f3h              _StartWorkCount
+     00c7h              _Statu_LowPow_Work
+     063bh              _Surge_Protect
+     0a0bh              _System_Init
+     018ch              _TargetPower
+     000ch              _TargetPower_LimitTab
+     01c5h              _TargetTemp
+     01b6h              _TargetTemp_buf
+     01a2h              _Tcr_buf
+     01b9h              _Temp_Coil
+     00e7h              _Temp_IGBT
+     00ech              _Temp_PAN
+     0320h              _TimeBase
+     030bh              _Timer0_Init
+     0315h              _Timer1_Init
+     002ch              _Timer2_Init
+     0a1ch              _UI_Task
+     01b3h              _Undefine
+     0192h              _UnderVoltageCnt
+     09e7h              _Var_Init
+     01bdh              _Vol_Cal_H
+     01bch              _Vol_Cal_L
+     0ca9h              _Voltage_Calculation
+     0d5ah              __DELAYX0
+     0d59h              __DELAYX1
+     0d59h              __DELAYX2
+     0d58h              __DELAYX3
+     0d58h              __DELAYX4
+     0d57h              __DELAYX5
+     0d57h              __DELAYX6
+     0d63h              __DELAYY0_isr00
+     0d63h              __DELAYY1_isr00
+     0d62h              __DELAYY2_isr00
+     0d62h              __DELAYY3_isr00
+     0d61h              __DELAYY4_isr00
+     0d61h              __DELAYY5_isr00
+     0085h[4]           _bIIC_ERROR
+     0085h[3]           _bInitSet
+     0085h[0]           _bInitSet_PanOut_Cur
+     0085h[2]           _bInitSet_pulseNum
+     0085h[1]           _bInitSet_pulseWidth
+     0d94h              _builtin_holtek_mulhi3_isr00
+     0da7h              _builtin_holtek_mulsi3_isr00
+     0d6fh              _builtin_holtek_udivmodhi4_isr00
+     00b9h              _builtin_holtek_udivmodhi4_isr00_2
+     0187h              _cmd
+     01c0h              _data
+     01c1h              _dataID
+     0074h              _main
+     01beh              _panOut_Current_buf
+     01b5h              _pulseNum_buf
+     01b4h              _pulseWidth_buf
+     00c5h              _u16ErrorBuf
+     0094h              r104
+     009ah              r108
+     0098h              r114
+     009ch              r118
+     009eh              r11c
+     0096h              r124
+     00a0h              r128
+     00a2h              r134
+     00a4h              r138
+     008fh              r13c
+     0095h              r204
+     009bh              r208
+     0099h              r214
+     009dh              r218
+     009fh              r21c
+     0097h              r224
+     00a1h              r228
+     00a3h              r234
+     00a5h              r238
+     0090h              r23c
+     01c8h              r304
+     01cch              r324
+     01c9h              r404
+     01cdh              r424
+     01cah              r504
+     01ceh              r524
+     01cbh              r604
+     01cfh              r624
+     0086h              ra
+     00a8h              ra24
+     0093h              ra3c
+     0087h              rb
+     00a9h              rb04
+     008dh              rb24
+     00a6h              rb38
+     0091h              rb3c
+     0088h              rc
+     00aah              rc04
+     008eh              rc24
+     00a7h              rc38
+     0092h              rc3c
+     0089h              rd
+     008ah              re
+     008bh              rf
+     008ch              rg
+     0061h              startup_value_1
+
+     Address            Public by Value
+     000ch              _TargetPower_LimitTab
+     0010h              _PowerVad_Tab
+     002ch              _Timer2_Init
+     0061h              startup_value_1
+     0074h              _main
+     0086h              ra
+     0087h              rb
+     0088h              rc
+     0089h              rd
+     008ah              re
+     008bh              rf
+     008ch              rg
+     008dh              rb24
+     008eh              rc24
+     008fh              r13c
+     0090h              r23c
+     0091h              rb3c
+     0092h              rc3c
+     0093h              ra3c
+     0094h              r104
+     0095h              r204
+     0096h              r124
+     0097h              r224
+     0098h              r114
+     0099h              r214
+     009ah              r108
+     009bh              r208
+     009ch              _ISR_CMP_OPA_Init
+     009ch              r118
+     009dh              r218
+     009eh              r11c
+     009fh              r21c
+     00a0h              r128
+     00a1h              r228
+     00a2h              r134
+     00a3h              r234
+     00a4h              r138
+     00a5h              r238
+     00a6h              rb38
+     00a7h              rc38
+     00a8h              _Calibration_OPA
+     00a8h              ra24
+     00a9h              rb04
+     00aah              rc04
+     00b8h              _Calibration_CMP_2
+     00b9h              _builtin_holtek_udivmodhi4_isr00_2
+     00bch              _Moving_AVG_Filter_2
+     00c5h              _u16ErrorBuf
+     00c7h              _Statu_LowPow_Work
+     00c8h              _OffCurrent_TH
+     00d2h              _PanDetPulseNum
+     00d4h              _OvpLock_Cnt
+     00d6h              _AD_Vac_Buf
+     00dbh              _AD_Iac_Buf
+     00e4h              _PPGTA_copy
+     00e6h              _IH_Status_App
+     00e7h              _Temp_IGBT
+     00e8h              _PPGTA_Min
+     00eah              _LimTargetPower
+     00ech              _Temp_PAN
+     00eeh              _PowerStep
+     00efh              _PPGTA_buf
+     00f1h              _Check_Sum
+     00f2h              _PowerStep_buf
+     00f3h              _StartWorkCount
+     00f4h              _R_PowerIV
+     00f8h              _ADCUR
+     00fah              _PanMoveInDet
+     00fbh              _LowPow_Cnt
+     00fbh              _Calibration_CMP0
+     00fch              _HW_State_type1
+     00fdh              _ErrRecoveryTimer
+     00feh              _ControlSet_App
+     00ffh              _Beep_Cmd
+     014ah              _Calibration_CMP
+     0180h              _ADVOL
+     0182h              _AD_Vac
+     0183h              _IGBT_OvertemperCnt
+     0184h              _LowPow_ON
+     0185h              _AD_Iac
+     0186h              _OverPADtemper_Cnt
+     0187h              _cmd
+     0188h              _NoPanDetectedCnt
+     0189h              _PanDetPulseCnt
+     018ah              _Beep_Cnt
+     018ch              _TargetPower
+     018eh              _PowerChgDebCntP
+     018fh              _Ad_value
+     0190h              _CMP_OPA_Init
+     0190h              _Ad_ChannelIndex
+     0191h              _OverCurrentCnt
+     0192h              _UnderVoltageCnt
+     0193h              _OverVoltageCnt
+     0194h              _LowPow_EndTime_Cnt
+     0196h              _PowerChgDebCntN
+     019bh              _Ntc_HotTIME
+     01a1h              _I2cError_Cnt
+     01a2h              _Tcr_buf
+     01a4h              _R_Iac_2048
+     01a8h              _BI
+     01aah              _ADPAN
+     01abh              _ADIGBT
+     01ach              _KI
+     01aeh              _LowPow_EndTime
+     01afh              _KV
+     01b0h              _LowPow_Cycle
+     01b1h              _R_Vac_64
+     01b3h              _Undefine
+     01b4h              _pulseWidth_buf
+     01b5h              _pulseNum_buf
+     01b6h              _TargetTemp_buf
+     01b7h              _Adrh_Buf
+     01b8h              _Adrl_Buf
+     01b9h              _Temp_Coil
+     01bah              _Cur_Cal_L
+     01bbh              _Cur_Cal_H
+     01bch              _Vol_Cal_L
+     01bdh              _Vol_Cal_H
+     01beh              _panOut_Current_buf
+     01bfh              _Igbt_ovp_buf
+     01c0h              _data
+     01c1h              _dataID
+     01c2h              _OtherSet_App
+     01c3h              _ProtectSet_App
+     01c4h              _PanDetSet_App
+     01c5h              _TargetTemp
+     01c7h              _R_PanTemp
+     01c8h              r304
+     01c9h              r404
+     01cah              r504
+     01cbh              r604
+     01cch              r324
+     01cdh              r424
+     01ceh              r524
+     01cfh              r624
+     01ebh              _PPG_Config
+     021eh              _IGBT_PowerOn
+     0237h              _PowerOnProc
+     0246h              _PowerOffProc
+     0250h              _Adj_Power
+     030bh              _Timer0_Init
+     0315h              _Timer1_Init
+     0320h              _TimeBase
+     0349h              _ADC_Init
+     038bh              _Moving_AVG_Filter
+     03e7h              _ADC_Task
+     0085h[0]           _bInitSet_PanOut_Cur
+     0085h[1]           _bInitSet_pulseWidth
+     0085h[2]           _bInitSet_pulseNum
+     0085h[3]           _bInitSet
+     0085h[4]           _bIIC_ERROR
+     04f1h              _ProtectWithAD_Task
+     061dh              _Protect_ErrRecovery
+     063bh              _Surge_Protect
+     064eh              _NTC_Detect
+     0684h              _OverTEMP_PowerDrop
+     06aah              _IIC_Init
+     06bdh              _IIC_TimeOut
+     06d8h              _I2c_ISR
+     078fh              _Prepare_PanDetect
+     0797h              _PanMoveOut_Detect
+     080ch              _Pan_Detect_Cnt
+     0858h              _PanMoveIn_Detect
+     08aeh              _ISR_CMP4
+     08e9h              _ISR_TMR0_TMR1
+     0928h              _ISR_ADC
+     092fh              _ISR_CMP1
+     0947h              _ISR_CMP2
+     094fh              _ISR_CMP3
+     0954h              _ISR_CMP5
+     095eh              _ISR_PPGATCD
+     0964h              _ISR_PPGRETRI
+     098ah              _ClearMemory
+     09b5h              _IO_Init
+     09e7h              _Var_Init
+     0a0bh              _System_Init
+     0a1ch              _UI_Task
+     0a75h              _LowPow_PowerUpdata
+     0aa8h              _Beep_Init
+     0ab0h              _Beep_Task
+     0afbh              _Fan_Task
+     0b06h              _Get_LimTargetPower
+     0b86h              _LowPow_Control
+     0be6h              _LowPow_Init
+     0c1dh              _PowerControl
+     0ca9h              _Voltage_Calculation
+     0cbdh              _Current_Calculation
+     0cebh              _PowerCalculation_Function
+     0d41h              _PowerControl_Task
+     0d57h              __DELAYX5
+     0d57h              __DELAYX6
+     0d58h              __DELAYX3
+     0d58h              __DELAYX4
+     0d59h              __DELAYX1
+     0d59h              __DELAYX2
+     0d5ah              __DELAYX0
+     0d61h              __DELAYY4_isr00
+     0d61h              __DELAYY5_isr00
+     0d62h              __DELAYY2_isr00
+     0d62h              __DELAYY3_isr00
+     0d63h              __DELAYY0_isr00
+     0d63h              __DELAYY1_isr00
+     0d6fh              _builtin_holtek_udivmodhi4_isr00
+     0d94h              _builtin_holtek_mulhi3_isr00
+     0da7h              _builtin_holtek_mulsi3_isr00
+     0dc6h              _Crom2PromNext
+     0dc6h              _Crom2Prom
+
+
+ROM Usage Statistics
+     Size      Used     Percentage
+     2000h     0dc9h    43%
+
+RAM Usage Statistics
+    Bank      Size      Used     Percentage
+     00h       0080h     0080h    100%
+     01h       0080h     0050h    62%
+     02h       0080h     0000h    0%
+     03h       0080h     0000h    0%
+     Total     0200h     00d0h    40%
+
+Use Stack Count
+_main: 4
+_I2c_ISR: 0
+_ISR_CMP4: 1
+_ISR_TMR0_TMR1: 1
+_ISR_ADC: 0
+_ISR_CMP1: 0
+_ISR_CMP2: 0
+_ISR_CMP3: 0
+_ISR_CMP5: 0
+_ISR_PPGATCD: 0
+_ISR_PPGRETRI: 0
+
+Call Tree
+    @dummy
+        _main (0)
+            _builtin_holtek_delay_isr00 (1)
+            _ClearMemory (1)
+            _System_Init (1)
+                _IO_Init (2)
+                _Timer0_Init (2)
+                _Timer1_Init (2)
+                _Timer2_Init (2)
+                _ADC_Init (2)
+                _CMP_OPA_Init (2)
+                    _Calibration_CMP0 (3)
+                        __DELAYX (4)
+                    _Calibration_OPA (3)
+                        _builtin_holtek_delay_isr00 (4)
+                    _Calibration_CMP (3)
+                        __DELAYX (4)
+                _ISR_CMP_OPA_Init (2)
+                _Beep_Init (2)
+                _IIC_Init (2)
+                _PPG_Config (2)
+                _Var_Init (2)
+            __DELAYX (1)
+            _Surge_Protect (1)
+            _LowPow_PowerUpdata (1)
+            _ADC_Task (1)
+                _Moving_AVG_Filter (2)
+                    _Crom2Prom (3)
+                    _builtin_holtek_divmodhi4_isr00 (3)
+            _OverTEMP_PowerDrop (1)
+            _NTC_Detect (1)
+            _Protect_ErrRecovery (1)
+            _PanMoveIn_Detect (1)
+                _Prepare_PanDetect (2)
+                _Pan_Detect_Cnt (2)
+                _PowerOffProc (2)
+                _IGBT_PowerOn (2)
+                    _PPG_Config (3)
+            _PowerControl_Task (1)
+                _PowerCalculation_Function (2)
+                    _Current_Calculation (3)
+                        _builtin_holtek_mulhi3_isr00 (4)
+                    _Voltage_Calculation (3)
+                        _builtin_holtek_mulhi3_isr00 (4)
+                    _builtin_holtek_mulsi3_isr00 (3)
+                _PowerControl (2)
+                    _Get_LimTargetPower (3)
+                        _builtin_holtek_mulhi3_isr00 (4)
+                        _Crom2Prom (4)
+                        _Crom2Prom (4)
+            _IIC_TimeOut (1)
+            _UI_Task (1)
+                _PowerOnProc (2)
+                    _Prepare_PanDetect (3)
+                _PowerOffProc (2)
+                _Beep_Task (2)
+                _Fan_Task (2)
+            _PanMoveOut_Detect (1)
+                _Prepare_PanDetect (2)
+            _TimeBase (1)
+            _ProtectWithAD_Task (1)
+                _PowerOffProc (2)
+    @dummy60
+        _I2c_ISR (0)
+    @dummy4
+        _ISR_CMP4 (0)
+            _LowPow_Init (1)
+    @dummy36
+        _ISR_TMR0_TMR1 (0)
+            _LowPow_Control (1)
+            _Adj_Power (1)
+    @dummy20
+        _ISR_ADC (0)
+    @dummy8
+        _ISR_CMP1 (0)
+    @dummy24
+        _ISR_CMP2 (0)
+    @dummy28
+        _ISR_CMP3 (0)
+    @dummy40
+        _ISR_CMP5 (0)
+    @dummy52
+        _ISR_PPGATCD (0)
+    @dummy56
+        _ISR_PPGRETRI (0)
+
+HLINK: Program entry point at section '@code' (address 0) of file 'd:\應用技術文件檢查\修改\電磁爐\was-21a1-繁簡中上網包(更新)\was-21a1-附件下載\ht45f0036\ht45f0036\was-21a1_cod\code-低功率連續加熱單管電磁爐應用方案-電源加熱板_v1.06_20250826\code-power heating board-v1.06\Output\MAIN.OBJ'
+
+Total 0 error(s), Total 0 Warning(s)
